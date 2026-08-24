@@ -1,0 +1,19 @@
+[project]
+name = "agent-chat-backend"
+version = "0.1.0"
+description = "FastAPI backend that streams a Claude Agent SDK conversation over WebSockets"
+readme = "README.md"
+authors = [
+    { name = "Rajarajacholan Krishnamurthy", email = "krisrajz@live.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "claude-agent-sdk>=0.2.144",
+    "fastapi>=0.141.1",
+    "uvicorn[standard]>=0.52.4",
+    "websockets>=17.0.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.7,<0.12.0"]
+build-backend = "uv_build"

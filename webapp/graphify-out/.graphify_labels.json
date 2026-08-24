@@ -1,0 +1,14 @@
+{
+  "0": "devDependencies",
+  "1": ".oxlintrc.json",
+  "2": "App",
+  "3": "main.py",
+  "4": "package.json",
+  "5": "Claude Agent SDK Chat App",
+  "6": "scripts",
+  "7": "__init__.py",
+  "8": "vite.config.js",
+  "9": "agent-chat-backend",
+  "10": "React + Vite",
+  "11": "backend/README.md"
+}

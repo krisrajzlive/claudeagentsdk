@@ -1,0 +1,173 @@
+{
+  "communities": {
+    "0": [
+      "frontend_package_devdependencies",
+      "frontend_package_devdependencies_oxlint",
+      "frontend_package_devdependencies_types_react",
+      "frontend_package_devdependencies_types_react_dom",
+      "frontend_package_devdependencies_vite",
+      "frontend_package_devdependencies_vitejs_plugin_react",
+      "oxlint",
+      "types_react",
+      "types_react_dom",
+      "vite",
+      "vitejs_plugin_react"
+    ],
+    "1": [
+      "frontend_oxlintrc",
+      "frontend_oxlintrc_plugins",
+      "frontend_oxlintrc_rules",
+      "frontend_oxlintrc_rules_react_only_export_components",
+      "frontend_oxlintrc_rules_react_rules_of_hooks",
+      "frontend_oxlintrc_schema",
+      "ref_oxc",
+      "ref_warn"
+    ],
+    "2": [
+      "frontend_src_app",
+      "frontend_src_app_app",
+      "frontend_src_app_app_appendtolastassistant",
+      "frontend_src_app_app_handlekeydown",
+      "frontend_src_app_app_sendprompt",
+      "frontend_src_main",
+      "ref_react"
+    ],
+    "3": [
+      "backend_src_agent_chat_backend_main",
+      "backend_src_agent_chat_backend_main_chat",
+      "backend_src_agent_chat_backend_main_health",
+      "backend_src_agent_chat_backend_main_rationale_1",
+      "get",
+      "websocket"
+    ],
+    "4": [
+      "frontend_package",
+      "frontend_package_name",
+      "frontend_package_private",
+      "frontend_package_type",
+      "frontend_package_version"
+    ],
+    "5": [
+      "frontend_package_dependencies",
+      "frontend_package_dependencies_react",
+      "frontend_package_dependencies_react_dom",
+      "react",
+      "react_dom"
+    ],
+    "6": [
+      "frontend_package_scripts",
+      "frontend_package_scripts_build",
+      "frontend_package_scripts_dev",
+      "frontend_package_scripts_lint",
+      "frontend_package_scripts_preview"
+    ],
+    "7": [
+      "backend_src_agent_chat_backend_init"
+    ],
+    "8": [
+      "frontend_vite_config"
+    ],
+    "9": [
+      "pkg_agent_chat_backend"
+    ]
+  },
+  "cohesion": {
+    "0": 0.18181818181818182,
+    "1": 0.25,
+    "2": 0.42857142857142855,
+    "3": 0.3333333333333333,
+    "4": 0.4,
+    "5": 0.4,
+    "6": 0.4,
+    "7": 1.0,
+    "8": 1.0,
+    "9": 1.0
+  },
+  "gods": [
+    {
+      "id": "frontend_src_app_app",
+      "label": "App()",
+      "degree": 5
+    },
+    {
+      "id": "frontend_package_scripts",
+      "label": "scripts",
+      "degree": 5
+    },
+    {
+      "id": "frontend_oxlintrc_plugins",
+      "label": "plugins",
+      "degree": 3
+    },
+    {
+      "id": "frontend_oxlintrc_rules",
+      "label": "rules",
+      "degree": 3
+    },
+    {
+      "id": "ref_react",
+      "label": "react",
+      "degree": 3
+    },
+    {
+      "id": "frontend_src_app_app_handlekeydown",
+      "label": "handleKeyDown()",
+      "degree": 2
+    },
+    {
+      "id": "frontend_src_app_app_sendprompt",
+      "label": "sendPrompt()",
+      "degree": 2
+    },
+    {
+      "id": "backend_src_agent_chat_backend_main_chat",
+      "label": "chat()",
+      "degree": 2
+    },
+    {
+      "id": "backend_src_agent_chat_backend_main_health",
+      "label": "health()",
+      "degree": 2
+    },
+    {
+      "id": "frontend_package_devdependencies_oxlint",
+      "label": "oxlint",
+      "degree": 2
+    }
+  ],
+  "surprises": [
+    {
+      "source": "plugins",
+      "target": "react",
+      "source_files": [
+        "frontend/.oxlintrc.json",
+        "frontend/.oxlintrc.json"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "extends",
+      "note": "Bridges community 1 → community 2"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `devDependencies` connect `Community 0` to `Community 4`?",
+      "why": "High betweenness centrality (0.162) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `scripts` connect `Community 6` to `Community 4`?",
+      "why": "High betweenness centrality (0.077) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `dependencies` connect `Community 5` to `Community 4`?",
+      "why": "High betweenness centrality (0.075) - this node is a cross-community bridge."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `oxlint`, `@types/react`, `@types/react-dom` to the rest of the system?",
+      "why": "20 weakly-connected nodes found - possible documentation gaps or missing edges."
+    }
+  ]
+}

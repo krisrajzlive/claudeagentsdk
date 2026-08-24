@@ -1,0 +1,19 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY}
+      FRONTEND_ORIGIN: http://localhost:5173
+      AGENT_MODEL: ${AGENT_MODEL:-claude-sonnet-4-5-20250929}
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_WS_URL: ws://localhost:8000/ws/chat
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
